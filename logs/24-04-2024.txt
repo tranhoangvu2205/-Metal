@@ -1,0 +1,2 @@
+::1(admin)--query--tables(delete from table_user_online where time < 1713930760) (11:02:40 24/04/2024)
+::1(admin)--query--tables(delete from table_user_online where time < 1713942357) (14:15:57 24/04/2024)

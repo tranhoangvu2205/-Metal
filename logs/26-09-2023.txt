@@ -1,0 +1,6 @@
+49.213.78.6()--query--tables(delete from table_user_online where time < 1695709685) (13:38:05 26/09/2023)
+49.213.78.7()--query--tables(delete from table_user_online where time < 1695725200) (17:56:40 26/09/2023)
+49.213.78.7()--update--news([["","id","=","31"]]) (17:56:40 26/09/2023)
+49.213.78.7()--query--tables(delete from table_user_online where time < 1695725669) (18:04:29 26/09/2023)
+49.213.78.7()--query--tables(delete from table_user_online where time < 1695730034) (19:17:14 26/09/2023)
+49.213.78.7()--update--news([["","id","=","18"]]) (19:17:14 26/09/2023)

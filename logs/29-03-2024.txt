@@ -1,0 +1,8 @@
+49.213.78.6()--query--tables(delete from table_user_online where time < 1711681738) (10:18:58 29/03/2024)
+49.213.78.6()--update--news([["","id","=",24]]) (10:18:58 29/03/2024)
+49.213.78.6()--query--tables(delete from table_user_online where time < 1711681738) (10:18:58 29/03/2024)
+49.213.78.6()--update--news([["","id","=",24]]) (10:18:59 29/03/2024)
+49.213.78.7()--query--tables(delete from table_user_online where time < 1711712748) (18:55:48 29/03/2024)
+49.213.78.7()--update--product([["","id","=",372]]) (18:55:48 29/03/2024)
+49.213.78.7()--query--tables(delete from table_user_online where time < 1711712749) (18:55:49 29/03/2024)
+49.213.78.7()--update--product([["","id","=",372]]) (18:55:49 29/03/2024)

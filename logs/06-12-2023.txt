@@ -1,0 +1,2 @@
+42.118.70.239()--query--tables(delete from table_user_online where time < 1701827952) (09:09:12 06/12/2023)
+42.114.204.133()--query--tables(delete from table_user_online where time < 1701851824) (15:47:04 06/12/2023)

@@ -1,0 +1,2 @@
+::1()--query--tables(delete from table_user_online where time < 1685711366) (20:19:26 02/06/2023)
+::1()--update--product([["","id","=","8"]]) (20:19:26 02/06/2023)
